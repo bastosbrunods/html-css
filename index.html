@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Curso de HTML e CSS - Estudonauta!</title>
+</head>
+<body>
+    <header>
+        <h1>Curso Desenvolvimento Web</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="produtos.html">Produtos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Blog Posts</h1>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus autem cupiditate, quibusdam, dolorum officiis praesentium repellat ab iusto blanditiis, illum dicta aliquid? Nobis nulla quas repellat non iusto cupiditate recusandae.
+        </p>
+        <h2>Post 1</h2>
+        <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quas eius perspiciatis nemo nesciunt nobis ipsum libero nihil sint. Perferendis commodi cupiditate facere ex at incidunt nobis reprehenderit nulla eveniet ab.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Magnam quam inventore hic voluptatem labore assumenda? Voluptatibus sunt, accusantium assumenda sit, quibusdam doloremque ea commodi tenetur nulla nam ullam facilis nostrum.
+        </p>
+        <img src="img/HP-Indigo-6R.jpg" alt="HP Indigo 6k">
+        <h2>Post 2</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse repellat, ea quod sit ipsum dicta, maiores at fugiat, necessitatibus et in. Quod saepe, voluptas ea cum laboriosam voluptatem ipsam minima?
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dicta provident eum corporis sit hic, a similique est voluptatibus laudantium alias quo molestias sunt accusantium, quod ipsam quasi et sequi minima.
+        </p>
+        <h2>Post 3</h2>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, sunt! Officia dignissimos tempore, accusantium, sunt incidunt perspiciatis nam dolorum aliquam, facilis veniam doloremque nulla corporis nisi alias. Ad, nostrum aspernatur.
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis deserunt, quo facilis fuga aut accusantium ipsum vel ullam eos qui temporibus autem saepe. Doloribus voluptatibus placeat possimus labore non magni?
+        </p>
+
+    </main>
+    <form>
+    <fieldset>
+        <legend>Informações Pessoais</legend>
+        
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" name="nome" required>
+        
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+        
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" 
+               pattern="[0-9]{2}-[0-9]{5}-[0-9]{4}">
+        
+        <label for="nascimento">Data de Nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento">
+        
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" 
+               min="18" max="120">
+    </fieldset>
+    
+    <fieldset>
+        <legend>Preferências</legend>
+        
+        <label for="cor">Cor Favorita:</label>
+        <input type="color" id="cor" name="cor">
+        
+        <label for="volume">Volume:</label>
+        <input type="range" id="volume" name="volume" 
+               min="0" max="100" value="50">
+    </fieldset>
+    
+    <button type="submit">Enviar</button>
+</form>
+
+<details>
+    <summary>Clique para ver mais informações</summary>
+    <p>Conteúdo adicional que aparece quando expandido.</p>
+</details>
+
+<datalist id="navegadores">
+    <option value="Chrome">
+    <option value="Firefox">
+    <option value="Safari">
+    <option value="Edge">
+</datalist>
+
+<label for="navegador">Escolha seu navegador:</label>
+<input list="navegadores" id="navegador" name="navegador">
+
+<!--Máscaras de Input e Validação-->
+
+<!-- CPF -->
+<input type="text" pattern="[0-9]{3}\.[0-9]{3}\.[0-9]{3}-[0-9]{2}" 
+       placeholder="000.000.000-00" title="Formato: 000.000.000-00">
+
+<!-- CEP -->
+<input type="text" pattern="[0-9]{5}-[0-9]{3}" 
+       placeholder="00000-000" title="Formato: 00000-000">
+
+<!-- Telefone Celular -->
+<input type="tel" pattern="\([0-9]{2}\) [0-9]{5}-[0-9]{4}" 
+       placeholder="(00) 00000-0000" title="Formato: (00) 00000-0000">
+
+<!--Recursos Multimídia-->
+
+<video width="800" height="450" controls poster="thumbnail.jpg">
+    <source src="video.mp4" type="video/mp4">
+    <source src="video.webm" type="video/webm">
+    <source src="video.ogg" type="video/ogg">
+    <p>Seu navegador não suporta o elemento video.</p>
+</video>
+
+<!--Canvas-->
+
+<canvas id="meuCanvas" width="800" height="600">
+    Seu navegador não suporta canvas.
+</canvas>
+
+
+
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+    <!-- Retângulo -->
+    <rect x="50" y="50" width="150" height="100" 
+          fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    
+    <!-- Círculo -->
+    <circle cx="300" cy="100" r="50" 
+            fill="#e74c3c" opacity="0.8"/>
+    
+    <!-- Linha -->
+    <line x1="50" y1="200" x2="350" y2="200" 
+          stroke="#34495e" stroke-width="3"/>
+    
+    <!-- Texto -->
+    <text x="200" y="250" text-anchor="middle" 
+          font-family="Arial" font-size="20" fill="#2c3e50">
+        Gráfico SVG
+    </text>
+</svg>
+
+<svg width="300" height="200">
+    <!-- Bezier curve -->
+    <path d="M50,150 Q150,50 250,150" 
+          stroke="#9b59b6" stroke-width="3" fill="none"/>
+    
+    <!-- Polígono (estrela) -->
+    <polygon points="150,20 176,92 250,92 192,138 218,210 150,164 82,210 108,
+    138 50,92 124,92"
+             fill="#f39c12" stroke="#e67e22" stroke-width="2"/>
+</svg>
+
+&#x2705; <!--Emojipedia-->
+<p><strong>Lorem ipsum</strong> dolor sit amet consectetur adipisicing elit.<br>Quas recusandae, iusto id laudantium aut alias beatae, at illum fugit possimus saepe molestiae praesentium voluptates dolor neque nemo dicta labore incidunt. <br>
+<em>Lorem ipsum dolor</em> sit amet consectetur adipisicing elit.<br>Laborum hic ratione saepe! Tenetur veritatis distinctio in sapiente ex alias quos dicta! Dolorum repudiandae ipsum nesciunt excepturi et possimus hic vero.
+</p>
+
+<img src="img/logo-html.png" alt="Logo HTML 5">
+<img src="img/logo-css3.png" alt="" srcset="">
+<img src="img/logo-js.png" alt="" srcset="">
+
+
+<!--Citações-->
+<p>Como digiria um amigo meu, <q>O computador é um burro rápido!</q></p>
+
+<!--Citações completas-->
+<blockquote cite="https://books.google.com.br/books/about/HTML_XHTML_e_CSS_Para_Leigos.html?id=E8ZtDwAAQBAJ&redir_esc=y">
+    <p>Esta é uma citação em bloco que pode abranger várias linhas. 
+    É usada para destacar trechos de texto importantes ou para citar 
+    fontes externas de maneira mais proeminente.</p>
+    <footer>— Autor Desconhecido, <cite>HTML, XHTML e CSS Para Leigos</cite></footer>
+</blockquote>
+
+<!--Abreviações-->
+Esse é um documento <abbr title="Linguagem de Marcação de Hipertexto">HTML5</abbr>.
+
+<!--Listas ordenadas-->
+<ol type="1" start="10">
+    <li>Acordar</li>
+    <li>Tomar Banho</li>
+    <li>Tomar Café</li>
+    <li>Me Vestir</li>
+    <li>Chamar o Uber</li>
+</ol>
+<!--Listas não ordenadas-->
+<ul type="square">
+    <li>Ligar o PC</li>
+    <li>Bater Ponto</li>
+    <li>Reunião de Carteira</li>
+</ul>
+<!--Usando links-->
+<p>Você pode acessar o meu portifolio no <a href="https://www.estudonauta.com" target="_blank" rel="external" title="GitHub"> GitHub</a></p>
+
+<p>Você pode ascessasr minha página de contato em <a href="contato.html" rel="prev" target="_self">CONTATO</a></p>
+
+<p>Download de arquivos:</p>
+<ul>
+    <li><a href="docs/meulivro.pdf" download="meulivro.pdf" type="application/pdf">Arquivo PDF</a></li>
+    <li><a href="docs/meulivro.zip">Arquivo ZIP</a></li>
+</ul>
+
+<!--Trabalhando com CSS-->
+
+<div id="color-degrade"></div>
+<footer id="footer-principal">
+    <p>Desenvolvido por Bruno Bastos</p>
+</footer>
+
+<script src="scripts.js"></script>
+</body>
+</html>

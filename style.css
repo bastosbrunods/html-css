@@ -1,0 +1,94 @@
+@charset "UTF-8";
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0; /*resetando margens padrão*/
+    padding: 0; /*resetando espaçamentos padrão*/
+    font-family: Roboto Slab, serif;
+    text-decoration: none;  /*resetando design padrão de links*/
+
+}
+
+:root {
+    --cor-primaria: #2B0057;
+    --cor-secundaria: #51158C;
+    --cor-terciaria: #B163FF;
+}
+
+header {
+    text-align: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-terciaria);
+}
+
+nav{
+    background-color: var(--cor-secundaria);
+}
+
+nav ul{
+    list-style: none; /*resetando design padrão de listas*/
+    padding: 10px;
+    
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+nav ul li a {
+    color: var(--cor-terciaria);
+}
+
+body {
+    background-color: blanchedalmond;
+}
+
+#color-degrade {
+    width: 300px;
+    height: 300px;
+    /*
+    background-image: linear-gradient(to right, purple, orange);
+    background-image: linear-gradient(to left, purple, orange);
+    background-image: linear-gradient(to top, purple, orange);
+    */
+    background-image: linear-gradient(to bottom, purple, orange);
+}
+
+#color-degrade:hover {
+    background-image: linear-gradient(to top, purple, orange);
+}
+
+main {
+    font-size: 1.1em;
+    max-width: 800px;
+    min-width: 300px;
+    margin: auto;
+    padding: 10px;
+    box-shadow: 5px 5px 5px rgba(128, 0, 128, 0.26);
+    border-radius: 10px;
+    background-color: white;
+}
+
+main img {
+    width: 100%;
+}
+
+h1 {
+     font-weight: bold;
+}
+
+p {
+    text-align: justify;
+    text-shadow: #2B0057;
+}
+#footer-principal{
+    background-color: var(--cor-primaria);
+    color: var(--cor-terciaria);
+    padding: 1em;
+    border: 4px solid var(--cor-primaria);
+}
+
+#footer-principal p{
+    text-align: center;
+    
+}
+

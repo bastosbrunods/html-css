@@ -1,0 +1,16 @@
+Tipos de Caixa:
+
+box-level - sempre começa na linha seguinte, ocupa a largura total da tela;
+inline-lvel - inicia-se na mesma linha do seu conteúdo anterior;
+
+exemplos de box-level:
+div; h1 ao h6; p; main; header; nav; article; aside; footer; form; video;
+
+- display: block;
+- margin: auto; /*caixa centralizada*/
+
+exemplos de inline-livel:
+span; a; code; small; strong; em; sup; sub; label; button; input; select;
+
+- display: inline;
+- display: inline-block; /*todas as caracteristicas block porém em linha*/
